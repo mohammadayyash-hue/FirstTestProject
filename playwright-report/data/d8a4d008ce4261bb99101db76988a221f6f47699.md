@@ -1,0 +1,125 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - generic:
+    - alert:
+      - generic [ref=e9]:
+        - img [ref=e11] [cursor=pointer]
+        - generic [ref=e12]:
+          - heading "حمّل تطبيق عرب ثيرابي" [level=3] [ref=e13]
+          - paragraph [ref=e14]: قم بتحميل تطبيقنا لتحسين تجربتك!
+        - link "تحميل" [ref=e16] [cursor=pointer]:
+          - /url: /ar/patient/download-app
+          - generic [ref=e17]: تحميل
+  - generic [ref=e19]:
+    - generic [ref=e20]:
+      - link [ref=e21] [cursor=pointer]:
+        - /url: /ar
+        - img [ref=e22]
+      - list [ref=e23]:
+        - listitem [ref=e24]:
+          - link "الملف الشخصي" [ref=e25] [cursor=pointer]:
+            - /url: /ar/patient/profile
+        - listitem [ref=e26]:
+          - link "المواعيد" [ref=e27] [cursor=pointer]:
+            - /url: /ar/patient/appointments
+        - listitem [ref=e28]:
+          - generic [ref=e29] [cursor=pointer]: English
+    - generic [ref=e30]:
+      - generic [ref=e31] [cursor=pointer]:
+        - generic [ref=e32]: Ayyash Automation Test646
+        - img [ref=e33]
+      - text: 󰀄 󰍃
+  - generic [ref=e35]:
+    - heading "تفاصيل الدفع" [level=2] [ref=e36]
+    - generic [ref=e37]:
+      - generic [ref=e41]:
+        - heading "Instant استشارة فورية" [level=3] [ref=e42]:
+          - img "Instant" [ref=e43]
+          - text: استشارة فورية
+        - paragraph [ref=e44]: 50 د.أ
+        - paragraph [ref=e45]:
+          - text: "40.00"
+          - generic [ref=e46]: د.أ
+        - paragraph
+        - paragraph [ref=e47]: جلسة استشارة ودعم نفسي صوتية/فيديو مدتها 30 دقيقة مع أخصائي نفسي مناوب.
+        - paragraph [ref=e48]: مدة الانتظار تقديرية وقصيرة نسبيًا، مع دعم فوري دون الحاجة لحجز مواعيد مسبقة.
+        - paragraph [ref=e49]: تهدئة وتوجيه أولي لمن يعاني من ضغط أو قلق ويحتاج إلى استماع عاجل.
+        - paragraph [ref=e50]: يمكنك بعد ذلك الاشتراك في أي باقة علاجية أخرى أو حجز جلسات منتظمة حسب احتياجك.
+      - generic [ref=e52]:
+        - heading "اختر طريقة الدفع" [level=4] [ref=e53]
+        - generic [ref=e54]:
+          - generic [ref=e56] [cursor=pointer]:
+            - generic [ref=e58]: بطاقة ائتمان
+            - generic [ref=e60]:
+              - img "VISA" [ref=e61]
+              - img "Master card" [ref=e62]
+              - img "Meeza" [ref=e63]
+          - generic [ref=e65] [cursor=pointer]:
+            - generic [ref=e67]: بطاقة ائتمان
+            - img [ref=e69]
+          - generic [ref=e71] [cursor=pointer]:
+            - generic [ref=e73]: باي بال
+            - img [ref=e75]
+          - generic [ref=e76]:
+            - generic [ref=e77] [cursor=pointer]:
+              - generic [ref=e79]: كليك
+              - img [ref=e81]
+            - text: 󰍝
+          - generic [ref=e83] [cursor=pointer]:
+            - generic [ref=e85]: زين كاش
+            - img "Zain Cash Iraq" [ref=e87]
+          - generic [ref=e89] [cursor=pointer]:
+            - generic [ref=e91]: محافظ بايموب
+            - generic [ref=e92]:
+              - img "Paymob Wallet Egypt" [ref=e93]
+              - generic [ref=e94]:
+                - img "Etisalat" [ref=e95]
+                - img "Vodafone" [ref=e96]
+                - img "WE Pay" [ref=e97]
+                - img "Orange" [ref=e98]
+                - img "Bank Wallet" [ref=e99]
+          - generic [ref=e101] [cursor=pointer]:
+            - generic [ref=e103]: فاليو
+            - img "Paymob ValU Egypt" [ref=e105]
+          - generic [ref=e107] [cursor=pointer]:
+            - generic [ref=e109]: تابي
+            - img "Tabby" [ref=e111]
+  - link [ref=e112] [cursor=pointer]:
+    - /url: https://api.whatsapp.com/send/?phone=962796784648&text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C+%D8%A3%D9%86%D8%A7+%D9%84%D8%AF%D9%8A+%D8%B3%D8%A4%D8%A7%D9%84..&type=phone_number&app_absent=0
+    - img [ref=e113]
+  - generic [ref=e115]:
+    - list [ref=e116]:
+      - listitem [ref=e117]:
+        - link "الرئيسية" [ref=e118] [cursor=pointer]:
+          - /url: /ar/
+      - listitem [ref=e119]:
+        - link "من نحن" [ref=e120] [cursor=pointer]:
+          - /url: /ar/about-us
+      - listitem [ref=e121]:
+        - link "فريق عرب ثيرابي" [ref=e122] [cursor=pointer]:
+          - /url: /ar/team
+      - listitem [ref=e123]:
+        - link "سياسة الخصوصية" [ref=e124] [cursor=pointer]:
+          - /url: /ar/privacy-policy
+      - listitem [ref=e125]:
+        - link "الشروط والأحكام" [ref=e126] [cursor=pointer]:
+          - /url: /ar/terms-and-conditions
+      - listitem [ref=e127]:
+        - link "اتصل بنا" [ref=e128] [cursor=pointer]:
+          - /url: /ar/contact-us
+    - generic [ref=e129]:
+      - link "Youtube" [ref=e130] [cursor=pointer]:
+        - /url: https://www.youtube.com/@arabtherapy
+        - img "Youtube" [ref=e131]
+      - link "Instagram" [ref=e132] [cursor=pointer]:
+        - /url: https://www.instagram.com/arabtherapyofficial/
+        - img "Instagram" [ref=e133]
+      - link "Twitter" [ref=e134] [cursor=pointer]:
+        - /url: https://twitter.com/arab_therapy
+        - img "Twitter" [ref=e135]
+      - link "Facebook" [ref=e136] [cursor=pointer]:
+        - /url: https://www.facebook.com/Arabtherapy
+        - img "Facebook" [ref=e137]
+```
